@@ -1,0 +1,10 @@
+
+resources:
+  jobs:
+    customer_etl_job:
+      name: customer_transactions_etl
+
+      tasks:
+        - task_key: run_customer_etl
+          notebook_task:
+            notebook_path: ../notebooks/01_customer_transactions_etl.ipynb
